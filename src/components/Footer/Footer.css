@@ -1,0 +1,30 @@
+.footer{
+    background-color: #000066;
+}
+
+.foooter__content{
+}
+
+.foooter__content-top{
+    display: flex;
+    gap: 1rem;
+}
+
+.foooter__content-top-left{
+    text-align: justify;
+    color: #90CAF9;
+}
+
+.foooter__content-top-right{
+    text-align: justify;
+    direction: rtl;
+    color: #90CAF9;
+}
+
+.foooter__content-bottom{
+    margin-top: 1rem;
+}
+
+.foooter__content-bottom-author{
+    color: #00ffcc;
+}

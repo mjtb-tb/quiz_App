@@ -1,0 +1,214 @@
+.main{
+    margin: 1rem;
+}
+
+.main__categoryTitle{
+    color: wheat;
+    margin-bottom: 1rem;
+}
+/* start category */
+.main__category{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.main__category-item{
+    color: white;
+    border: solid 1px white;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    transition: all 400ms ease;
+    cursor: pointer;
+}
+
+.main__category-item:hover{
+    color: #212121;
+    background-color: white;
+}
+
+.selectedCategory{
+    color: #212121;
+    background-color: white;
+}
+/* finish category */
+
+/* start difficulty */
+.main__difficultyTitle{
+    color: #2196F3;
+    margin: 1rem 0;
+}
+
+.main__difficulty{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.main__difficulty-item-easy{
+    color: #00cc00;
+    border: solid 1px #00cc00;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    transition: all 400ms ease;
+    cursor: pointer;
+}
+.main__difficulty-item-easy:hover{
+    color: #212121;
+    background-color: #00cc00;
+}
+
+.main__difficulty-item-medium{
+    color: yellow;
+    border: solid 1px yellow;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    transition: all 400ms ease;
+    cursor: pointer;
+}
+.main__difficulty-item-medium:hover{
+    color: #212121;
+    background-color: yellow;
+}
+
+.main__difficulty-item-hard{
+    color: #ff0000;
+    border: solid 1px #ff0000;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    transition: all 400ms ease;
+    cursor: pointer;
+}
+.main__difficulty-item-hard:hover{
+    color: #212121;
+    background-color: #ff0000;
+}
+
+.selectedDifficultyEasy{
+    color: #212121;
+    background-color: #00cc00;
+}
+.selectedDifficultyMedium{
+    color: #212121;
+    background-color: yellow;
+}
+.selectedDifficultyHard{
+    color: #212121;
+    background-color: #ff0000;
+}
+/* finish difficulty */
+
+.main__questionBox-container{
+    margin: 1rem 0;
+    display: flex;
+    justify-content: center;
+}
+
+.main__questionBox{
+    background-color: blueviolet;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    width: 300px;
+}
+
+.main__questionBox-scores{
+    margin-bottom: 0.5rem;
+}
+
+.main__questionBox-scores-correctAnswersCount{
+    display: flex;
+    gap: 1rem;
+}
+
+.main__questionBox-scores-points{
+    display: flex;
+    gap: 0.4rem;
+    color: #C8E6C9;
+}
+
+.main__questionBox-question{
+    margin: 1rem 0;
+    color: #C8E6C9;
+}
+
+.main__questionBox-form{
+    background-color: #3E2723;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0;
+}
+
+.main__questionBox-form-option{
+    width: 60%;
+    margin: 1rem 0;
+    padding: 0.5rem 0.5rem 0.5rem 0.2rem;
+    background-color: #ff0066;
+    border-top-right-radius: 1.5rem;
+    border-bottom-right-radius: 0.2rem;
+    cursor: pointer;
+    transition: all 400ms ease;
+}
+.main__questionBox-form-option:hover{
+    width: 70%;
+}
+
+.main__questionBox-form-buttonContainer{
+    text-align: center;
+}
+
+.main__questionBox-form-button{
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color:#FFAB00;
+    cursor: pointer;
+    transition: all 400ms ease;
+}
+.main__questionBox-form-button:hover{
+    background-color: #ffaa00bb;
+}
+
+.main__questionBox-form-button-icon{
+    font-size: 20px;
+}
+/* start messages */
+.main__correctMessageContainer{
+    position: fixed;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    display: none;
+    justify-content: center;
+}
+
+.showMessageCorrect{
+    display: flex;
+}
+
+.main__correctMessage{
+    background-color: #00ff00;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.main__incorrectMessageContainer{
+    position: fixed;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    display: none;
+    justify-content: center;
+}
+
+.showMessageIncorrect{
+    display: flex;
+}
+
+.main__incorrectMessage{
+    background-color: red;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    font-size: 1.5rem;
+}
+/* end messages */
